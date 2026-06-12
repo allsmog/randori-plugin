@@ -2,11 +2,15 @@
   "name": "@kuzushi/randori-plugin",
   "version": "1.0.0",
   "description": "Randori PASTA threat modeling plugin for Claude Code",
-  "author": "allsmog",
+  "author": "Sean Nejad",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/allsmog/randori-plugin.git"
+    "url": "git+https://github.com/allsmog/randori-plugin.git"
+  },
+  "homepage": "https://github.com/allsmog/randori-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/allsmog/randori-plugin/issues"
   },
   "files": [
     ".claude-plugin",
@@ -19,8 +23,14 @@
   ],
   "keywords": [
     "threat-modeling",
-    "PASTA",
-    "STRIDE",
-    "claude-code-plugin"
+    "pasta",
+    "stride",
+    "mitre-attack",
+    "attack-trees",
+    "data-flow-diagram",
+    "security-architecture",
+    "claude-code",
+    "claude-code-plugin",
+    "appsec"
   ]
 }
