@@ -1,6 +1,9 @@
 # Randori (乱取り) — PASTA Threat Modeling Plugin for Claude Code
 
-AI-powered threat modeling implementing the full PASTA (Process for Attack Simulation and Threat Analysis) methodology. STRIDE classification, MITRE ATT&CK mapping, data flow diagrams, attack trees, and evidence-anchored threat scenarios — all from your source code.
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/allsmog/randori-plugin)](https://github.com/allsmog/randori-plugin/releases)
+
+Claude Code plugin for PASTA threat modeling, with data flow diagrams, STRIDE classification, MITRE ATT&CK mapping, and risk assessment.
 
 Most teams skip threat modeling because it feels academic. Randori makes it a 10-minute conversation: type `/randori:pasta`, and Claude walks through all 7 PASTA stages, reads your code, builds DFDs, identifies threats with STRIDE, maps to ATT&CK techniques, and produces attack trees.
 
@@ -15,6 +18,8 @@ Most teams skip threat modeling because it feels academic. Randori makes it a 10
 - **OWASP Top 10 cross-reference**
 - **CAPEC pattern mapping**
 - **Resume support** — pick up where you left off
+
+[See the installation steps](#installation).
 
 ## Installation
 
